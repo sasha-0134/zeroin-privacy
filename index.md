@@ -4,7 +4,7 @@
 
 ## Overview
 
-ZeroIn is a math puzzle game developed by Helurd. This privacy policy explains how the app handles your information.
+ZeroIn is a math puzzle game developed by Sasha. This privacy policy explains how the app handles your information.
 
 ## Information We Collect
 
